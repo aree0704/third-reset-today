@@ -3,11 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = (
-    "Of course I forgot my password. "
-    "You called my son's name weak, so I punched the keyboard, "
-    'and you said "strong".'
-)
+LINE = "Sorry, my password is the length of a fish I caught in 2009, and it keeps getting longer."
 LIMIT = 140
 
 
@@ -19,6 +15,12 @@ def checked(line):
         raise SystemExit("the entry must be one line, with no space or break around it")
     if len(line) > LIMIT:
         raise SystemExit(f"the line has {len(line)} characters, {LIMIT} are allowed")
+    if not line.isprintable():
+        raise SystemExit("the line holds a control or other invisible character")
+    if "@" in line or "://" in line or "www." in line.lower():
+        raise SystemExit("the line holds a link or a handle")
+    if not line.endswith(".") or line.endswith(".."):
+        raise SystemExit("the line must end with one full stop")
     return line.encode("utf-8")
 
 

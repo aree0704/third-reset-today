@@ -323,7 +323,40 @@ My mom knows my password, but she says that's the only reason I ever call her.
 
 The ninth is the one of the crowded kind.
 
-## Why the first one
+## Revision 2: what the readers said, and the final line
+
+Two rounds of six blind readers, asked by the entrant's planning assistant, not in this session.
+
+| line | round 1, mean place of 11 | round 2, mean place of 7 |
+|---|---|---|
+| what I told my wife my bike cost | 1.8 | 2.7 |
+| the neighbor's name | 3.3 | 2.3 |
+| the fish | 3.3 | 2.5 |
+| the boots | 3.5 | not given |
+| my son's name, "strong" (my first) | 6.7, sixth | last with all six |
+
+The cat's birthday, a stand-in for the field, came tenth in round 1. The fish was put first most often, 5 times of 12
+over both rounds: it "pays off instantly", while the neighbor and the bike need a moment.
+
+Why my first line lost: "convoluted", "a skit". It has four steps (forgot, insult, punch, verdict) and asks the reader
+to conclude that the punch became the password. I had written down the runway and that missing step as its faults, and
+put it first all the same, because I counted its two turns and liked the picture. I had marked the fish down as an old
+joke in new clothes; for the readers the old joke is what makes it quick.
+
+Final: Sorry, my password is the length of a fish I caught in 2009, and it keeps getting longer.
+
+One-word tests against it, by the five criteria in order (my own reading):
+
+| change | verdict | reason |
+|---|---|---|
+| without "Sorry," | final by 1 | faster by a word, but a statement; "Sorry" makes it an excuse at the login screen (1, 4) |
+| "so" for "and" | final by 1 | "so" explains the joke, "and" tells it as a plain fact (2) |
+| without "in 2009" | final by 2 | loses the exact detail, and the years the fish had to grow (3) |
+| "the fish" for "a fish" | final by 1 | "the" sounds as if the fish had been mentioned before (4) |
+
+Nothing changed. "longer." is the last word, and it is true of the fish and of the password.
+
+## Why my first one (before the readers)
 
 The quick path: a site calls his son weak, he hits it, it is impressed. Everybody has been told "weak" by a password
 box, and nobody can remember what a fist typed, so it is a real reason and not only a remark. The absurd part is told
