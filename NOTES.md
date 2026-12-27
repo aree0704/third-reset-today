@@ -106,3 +106,170 @@ clearly, not just hold its own.
 72. My password is the size of the fish I caught in 2014, so it keeps getting longer.
 73. My password is my golf handicap, and I can't remember which one I told the computer.
 74. My password is the name of my gym, and I haven't been since I set it.
+
+## Cut to 16
+
+"Smile at" is the word where the first smile comes. "In five words" is what a stranger would say is going on.
+
+| line | smile at | in five words | second surprise | verdict |
+|---|---|---|---|---|
+| 72 fish | "fish" (7) | his fish keeps growing bigger | the password grows with it | keep, clean in one pass |
+| 4 bike, wife in room | "really cost" (7) | he hides the bike's price | "I've forgotten it" is a plain lie | keep, fits the moment best |
+| 70 bike, what I told her | "told my wife" (6) | he forgot his own lie | she is the one who remembers | keep |
+| 10 son's name weak, fist | "weak" (7) | the meter prefers a punch | "strong" as last word | keep, needs "so nobody knows it" |
+| 8 neighbour's name | "neighbour's name" (6) | too embarrassed to ask him | nine years | keep |
+| 33 hair colour | "natural" (5) | only the hairdresser still knows | on holiday until Monday | keep |
+| 1 weight | "lied" (8) | lied to his own computer | by how much | keep |
+| 37 son's full name | "yelling" (15) | full name means big trouble | up the stairs | keep, smile comes late |
+| 16 says it aloud | "whole office knows it" (13) | everyone knows it but him | working from home | keep |
+| 18 restaurant | "that day" (12) | he cannot spell restaurant | same | keep, only one turn |
+| 13 nine-year-old | "wait until he's home" (13) | the child is the expert | from school | keep |
+| 30 mum | "only reason" (10) | calls mum only for passwords | same | keep, warm |
+| 21 Kevin's hip | "hip" (15) | pretends it's a friendly call | "while I've got you" | keep, but the ask must be inferred |
+| 35 all the names | "the dog" (12) | mum mixes up the names | same | keep, recognition |
+| 52 maiden name | "calling Dad" (18) | mum has a secret past | same | keep, half a step to solve |
+| 48 spare key | "spare key" (8) | locked out of house too | two things | keep |
+
+Dropped, and why. 2, 3, 71, 73: same turn as 1 and 72, weaker. 5, 6, 7, 61: same turn as 4. 9: 8 has the reason
+("so I'd finally learn it"). 11, 12: 10 has the personal detail. 14, 15: 13 says both. 17: 16 is plainer. 19, 20: 18 is
+shorter. 22, 23, 24: 21 has the second turn. 25, 26, 27, 59, 74: a smile, seen coming after "diet", "garage",
+"resolution". 28: true, but no turn. 29, 31: 30 has the sting. 32, 64, 68, 65, 63: crowded; 32 is the best of them.
+34: 33 ends better. 36, 38: variants. 39, 40: the dots are an old help desk story. 41, 42: seen coming. 43, 44: the
+pride has to be inferred. 45: "I remember this but not that" is common. 46, 47: more a smile than an excuse. 49, 50:
+about the gym, not the password. 51: 52 is plainer. 53: a list. 54, 55: the hint is not an excuse. 56: a boast.
+57, 58: mild. 60: needs a scene. 62: solved, not heard. 66: crowded. 67: a list. 69: 70 ends better.
+
+## Three rewrites of each (a shorter, b more exact, c new ending); * = the one that goes on
+
+72 fish
+- a. My password is the length of a fish I caught in 2009, so it keeps getting longer.
+- b. My password is the length of the pike I caught in 2009, and it's a bit longer every time I tell it.
+- c.* My password is the length of a fish I caught in 2009, and it gets longer every time somebody asks.
+
+4 bike, wife in the room
+- a. My password is what this bike really cost, and my wife is standing right here.
+- b. My password is what my bike really cost, so until my wife goes back upstairs, I've forgotten it.
+- c.* My password is what my bike really cost, so until my wife leaves the room, I've forgotten it.
+
+70 what I told her
+- a. My password is what I told my wife the bike cost, and only she remembers.
+- b. My password is what I told my wife the bike cost, and it wasn't a number I could remember, just a small one.
+- c.* My password is what I told my wife the bike cost, and I can't exactly ask her what I said.
+
+10 fist
+- a. It called my son's name weak, so I punched the keyboard, and it said "strong".
+- b. Nobody knows my password. It said my son's name was weak, so I hit the keyboard with my fist, and it said "strong".
+- c.* I don't know it either. It said my son's name was weak, so I hit the keyboard with my fist, and it said "strong".
+
+8 neighbour
+- a. My password is my neighbour's name, and after nine years I can't just ask him.
+- b.* I made my password my neighbour's name so I'd finally learn it, and after nine years it's too late to ask him.
+- c. My password is my neighbour's name, and we've been waving for nine years, so I can't ask him now.
+
+33 hair
+- a. My password is my natural hair colour, and my hairdresser's on holiday.
+- b.* My password is my natural hair color, and my hairdresser is on vacation until Monday.
+- c. My password is my natural hair color, and the only one who knows it charges ninety dollars.
+
+1 weight
+- a.* My password is my weight, but I lied when I set it, and I can't remember by how much.
+- b. My password is my weight, but I took off a few pounds when I set it, and I can't remember how many.
+- c. My password is my weight, and it says I'm wrong, which is what I told the bathroom scale.
+
+37 full name
+- a. My password is my son's full name, and I only know it when I'm yelling.
+- b.* My password is my son's full name, and I can only remember it when I'm yelling it up the stairs.
+- c. My password is my son's full name, so I'll remember it as soon as he breaks something.
+
+16 out loud
+- a. I say my password out loud as I type, so the whole office knows it, but I'm at home.
+- b. I say it out loud as I type, so all of accounting knows my password, but today I'm working from home.
+- c.* I say my password out loud when I type it, so the whole office knows it, but today I'm working from home.
+
+18 spelling
+- a.* My password is "restaurant", spelled the way I spelled it that day.
+- b. My password is "Mediterranean", and I've spelled it right all morning, so that's the problem.
+- c. My password is "restaurant", and since then somebody taught me how to spell it.
+
+13 nine-year-old
+- a. I changed it to keep my nine-year-old out, and only he can get in.
+- b. I changed it to keep my nine-year-old out, so now I have to wait until he's home from swimming.
+- c.* I changed it so my nine-year-old couldn't get in, so we'll have to wait until he's home from school.
+
+30 mum
+- a.* My mom knows my password, but she says that's the only reason I ever call her.
+- b. My mom has it written down, but this month I've called her four times and never asked how she is.
+- c. My mom knows it, but then I'd have to stay on the phone and hear about her knee.
+
+21 Kevin
+- a. I didn't forget it, Kevin, I called about your mum's hip. But while I've got you.
+- b.* I haven't forgotten my password, Kevin, I called to ask about your mom's hip. But since you're logged in.
+- c. I only forget my password, Kevin, because nobody else tells me how your mom's hip is doing.
+
+35 all the names
+- a. My mother says both my sisters and the dog before she gets my name, and you expect a password.
+- b.* It runs in the family. My mother goes through both my sisters and the dog before she gets to my name.
+- c. Give me a second. My mother also says two sisters and a dog before she gets to me.
+
+52 maiden name
+- a. It says I got my mother's maiden name wrong too, so now I'm calling Dad.
+- b.* I forgot my password, and it says I have my mother's maiden name wrong too, so now I'm calling my dad.
+- c. I forgot my password, and it says I don't know my mother's maiden name, and Mom has gone very quiet.
+
+48 spare key
+- a. My password is where I hid the spare key, so I'm asking from the porch.
+- b. My password is the flowerpot where I hid the spare key, so that's two things I can't get into.
+- c.* My password is where I hid the spare key, so right now I'm locked out of the house too.
+
+What this step showed: "every time somebody asks" ties the fish to being asked again, which is criterion 4 and the
+weak place of 72 until now. The fist line is funny but long, and the excuse has to be put in front of it.
+
+## Pairs (my own reading, no model asked)
+
+F fish 72c, B bike and wife in the room 4c, T what I told my wife 70c, N neighbour 8b, H hair 33b, W weight 1a,
+M mom 30a, S fist 10c. Two numbers: the winner's margin with the first-named line shown first, then second; a minus
+means the other line took that order.
+
+| pair | winner | margins | reason |
+|---|---|---|---|
+| T-B | T | 1, -1, then T on criterion 1 | B has the better scene, but "I've forgotten it" is pretended; T really forgot |
+| T-F | T | 2, 1 | the growing fish is an old joke in new clothes; T has a consequence |
+| T-N | T | 1, 1 | N needs its reason explained ("so I'd finally learn it"); T needs nothing |
+| T-H | T | 2, 1 | H is one fact and stops; T is a lie and its price |
+| T-W | T | 2, 1 | both are forgotten lies; in T there is somebody to be caught by |
+| T-M | T | 2, 2 | M is warm, a smile |
+| T-S | S | -1, 1, then S | S is a picture anybody gets, and no wife joke; but it is long |
+| B-F | B | 1, 1 | B happens at the login screen; F could be told in a pub |
+| B-N | B | 1, 1 | B is quicker |
+| B-H | B | 2, 1 | B has somebody in the room |
+| B-W | B | 2, 1 | same |
+| B-M | B | 2, 2 | same |
+| B-S | S | -1, -1 | S really has no password any more |
+| F-N | N | -1, 1, then N | N is the fresher embarrassment, F the cleaner sentence |
+| F-H | F | 1, 1 | "longer every time somebody asks" answers the moment |
+| F-W | W | -1, 1, then W | W says "can't remember", F only says it changed |
+| F-M | F | 1, 2 | M is not a joke by itself |
+| F-S | S | -1, -2 | as T-S |
+| N-H | N | 1, 1 | N has a true small weakness, H a fact |
+| N-W | N | 1, 1 | weight is a subject everybody will reach for |
+| N-M | N | 2, 2 | |
+| N-S | S | -1, -1 | |
+| H-W | W | -1, -1 | |
+| H-M | H | 1, 1 | |
+| H-S | S | -2, -1 | |
+| W-M | W | 2, 1 | |
+| W-S | S | -1, -2 | |
+| M-S | S | -2, -2 | |
+
+Wins: S 7, T 6, B 5, N 4, W 3, F 2, H 1, M 0.
+
+Against S, looking for reasons to reject it: 114 characters in four steps; "I don't know it either" is a runway; a reader has to
+conclude that the fist's result is the password. So S wins on the idea and is not finished as a sentence.
+
+Against the stand-ins for the field:
+
+| stand-in | S | T | reason |
+|---|---|---|---|
+| ex's birthday, the therapist calls it progress | S by 2 | T by 1 | the therapist line is quick and polished, but it is the one everybody has |
+| the cat won't tell me which one | S by 3 | T by 3 | whimsy, nobody would say it |
+| past me and I aren't speaking | S by 3 | T by 2 | no personal detail |

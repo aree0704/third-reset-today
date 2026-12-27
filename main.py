@@ -3,13 +3,26 @@
 import os
 from pathlib import Path
 
-LINE = "My password is my weight, but I lied when I set it, and now I can't remember by how much."
+LINE = "My password is the length of a fish I caught in 2009, and it gets longer every time somebody asks."
+LIMIT = 140
+
+
+def checked(line):
+    """Return the line as bytes, or stop with an error if the gate would refuse it."""
+    if not line.strip():
+        raise SystemExit("the line is blank")
+    if len(line.splitlines()) != 1 or line != line.strip():
+        raise SystemExit("the entry must be one line, with no space or break around it")
+    if len(line) > LIMIT:
+        raise SystemExit(f"the line has {len(line)} characters, {LIMIT} are allowed")
+    return line.encode("utf-8")
 
 
 def main():
+    data = checked(LINE)
     folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
     folder.mkdir(parents=True, exist_ok=True)
-    (folder / "entry.txt").write_bytes(LINE.encode("utf-8"))
+    (folder / "entry.txt").write_bytes(data)
 
 
 if __name__ == "__main__":
