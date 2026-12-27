@@ -273,3 +273,58 @@ Against the stand-ins for the field:
 | ex's birthday, the therapist calls it progress | S by 2 | T by 1 | the therapist line is quick and polished, but it is the one everybody has |
 | the cat won't tell me which one | S by 3 | T by 3 | whimsy, nobody would say it |
 | past me and I aren't speaking | S by 3 | T by 2 | no personal detail |
+
+## The best two, one change at a time
+
+S, the fist:
+1. I don't know it either. It said my son's name was weak, so I hit the keyboard with my fist, and it said "strong".
+2. "hit the keyboard with my fist" -> "punched the keyboard": three words fewer, same picture. Better.
+3. "I don't know it either" -> "I never knew my password": names the password, but says it was never known, and the
+   contest is about forgetting. Half a step.
+4. It said -> You called: now it is said to the screen, in the moment, by somebody offended. There is no "it" left that
+   can mean two things. The biggest gain of all.
+5. Front: "How should I know my password?" / "Don't ask me my password." / "Of course I forgot my password." The third
+   says plainly that it was forgotten, and "of course" promises a reason. Better.
+6. "my son's name" -> "my wife's name", "my mother's name", "my dog's name": the son makes the punch a father's or a
+   mother's reflex; the dog is crowded; the mother is a playground insult. Son stays.
+7. "punched" -> "headbutted", "slapped", "sat on": the headbutt is louder but no longer in the son's defence. Stays.
+8. "and you said" -> "and that you called": repeats the verb, stumbles. Stays.
+9. Without the first sentence: funnier for a moment, but then no word says what was forgotten. It stays.
+10. One sentence, no "strong": "My password is whatever my fist hit when you called my son's name weak." Clean and
+   short, but one surprise only. Loses to 5 by 1 in both orders.
+
+Result: Of course I forgot my password. You called my son's name weak, so I punched the keyboard, and you said "strong".
+
+T, what I told my wife:
+1. My password is what I told my wife the bike cost, and I can't exactly ask her what I said.
+2. "the bike" -> "my bike": it is plainly his own fault. Better.
+3. End "and she's the only one who remembers": sharper, but the reader has to add that he cannot ask. Loses by 1.
+4. End "so I can't ask the only person who remembers": both facts, but it is heavy. Level.
+5. Without "exactly": flat. "Exactly" is where one hears him look away. It stays.
+
+Result: My password is what I told my wife my bike cost, and I can't exactly ask her what I said.
+
+S against T again: S first, S by 2; T first, S by 1. S has two turns (the punch, then "strong"), its last word is the
+joke, and it is spoken to the login screen. T has the truer weakness and is shorter. T would win with a reader who
+does not know that sites grade a password as weak or strong, or who finds the front of S slow.
+
+## Shortlist
+
+Of course I forgot my password. You called my son's name weak, so I punched the keyboard, and you said "strong".
+My password is what I told my wife my bike cost, and I can't exactly ask her what I said.
+I made my password my neighbor's name so I'd finally learn it, and after nine years it's too late to ask him.
+My password is what these boots really cost, so until my husband leaves the room, I've forgotten it.
+My password is the length of a fish I caught in 2009, and it gets longer every time somebody asks.
+I say my password out loud when I type it, so the whole office knows it, but today I'm working from home.
+My password is my natural hair color, and my hairdresser is on vacation until Monday.
+I changed my password to keep my nine-year-old out, so now we have to wait until he's home from school.
+My password is our anniversary, and I'd rather lose the account than ask my wife what it is.
+My mom knows my password, but she says that's the only reason I ever call her.
+
+The ninth is the one of the crowded kind.
+
+## Why the first one
+
+The quick path: a site calls his son weak, he hits it, it is impressed. Everybody has been told "weak" by a password
+box, and nobody can remember what a fist typed, so it is a real reason and not only a remark. The absurd part is told
+flatly, and the last word turns the site's judgement upside down.

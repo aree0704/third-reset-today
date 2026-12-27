@@ -3,7 +3,11 @@
 import os
 from pathlib import Path
 
-LINE = "My password is the length of a fish I caught in 2009, and it gets longer every time somebody asks."
+LINE = (
+    "Of course I forgot my password. "
+    "You called my son's name weak, so I punched the keyboard, "
+    'and you said "strong".'
+)
 LIMIT = 140
 
 
