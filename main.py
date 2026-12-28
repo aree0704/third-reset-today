@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "Sorry, my password is the length of a fish I caught in 2009, and it keeps getting longer."
+LINE = "My password is what I told my wife the bike cost, and I can't exactly ask her."
 LIMIT = 140
 
 

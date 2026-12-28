@@ -323,7 +323,31 @@ My mom knows my password, but she says that's the only reason I ever call her.
 
 The ninth is the one of the crowded kind.
 
-## Revision 2: what the readers said, and the final line
+## Revision 3: the real ranks, and the line that is entered now
+
+Entered: My password is what I told my wife the bike cost, and I can't exactly ask her.
+
+The fish with the real judge: 655th of 1,380, then 1,356th of 2,025. The best 500 go on to the final, so it was replaced.
+
+Two more rounds of six new blind readers, asked by the entrant's planning assistant, not in this session:
+
+| line | round 3, mean place of 12 | round 4, mean place of 7 |
+|---|---|---|
+| the bike's cost | 1.17, first with five of six | 3.33 in the short wording, 4.50 in the long one |
+| the ex's birthday (not one of my lines) | 3.17, second | 3.17 |
+| the fish | 5.83, fourth | not known here |
+
+Round 4 compared four wordings of the bike with the three next jokes. The short wording was the best of the four and
+about level with the ex, which the bike had beaten six to nothing in round 3. Four versions of one joke side by side
+may have cost each of them something; that is a guess.
+
+What the short wording changes against my 70c ("...my bike cost, and I can't exactly ask her what I said."): "what I
+said" is gone. It repeated "what I told my wife", and without it the line stops on the person he cannot ask.
+
+What I had wrong: in revision 2 I put the fish above the neighbor, and I had called the growing fish "an old joke in
+new clothes" in my first pairs. The real ranks fit that first remark, though they come without the judge's reasons.
+
+## Revision 2: what the readers said, and the line entered then (replaced)
 
 Two rounds of six blind readers, asked by the entrant's planning assistant, not in this session.
 
